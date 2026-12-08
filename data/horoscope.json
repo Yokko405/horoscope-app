@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-06T23:43:39.091Z",
-  "jst_date": "2026-12-07",
+  "updated_at": "2026-12-08T04:52:30.949Z",
+  "jst_date": "2026-12-08",
   "timezone": "Asia/Tokyo",
   "horoscopes": {
     "aries": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Aries",
-      "horoscope": "You might be feeling a bit perplexed today. On one side, your thoughts are filled with compassion and a desire for harmony in your family and workplace. Yet, on the flip side, there's a strong urge to tear everything down and begin anew! A decision is necessary. With the current energy around you and the intensity brewing within, finding a middle ground could be challenging. Remember to keep your impulses in check!",
-      "horoscope_ja": "今日は少し戸惑っているかもしれません。一方では、家族や職場での調和を願い、思いやりの気持ちでいっぱいです。しかしその一方で、すべてを壊して一からやり直したいという強い衝動にも駆られています。決断を下す必要があります。周囲のエネルギーと、内面で渦巻く激しい感情を考えると、妥協点を見つけるのは難しいかもしれません。衝動を抑えることを忘れないでください。"
+      "horoscope": "Today, Aries, your financial landscape may hold hidden complexities. You might discover discrepancies in your financial documents, or someone could be withholding the truth regarding a significant matter. While your trusting nature is admirable, it's wise to approach today's information with caution. Verify the details for yourself before making any decisions to ensure you protect your own interests.",
+      "horoscope_ja": "牡羊座のあなたにとって、今日の金銭状況には隠れた複雑な問題が潜んでいるかもしれません。財務書類に矛盾点が見つかったり、誰かが重要な事柄について真実を隠している可能性もあるでしょう。あなたの人を信じやすい性格は素晴らしいものですが、今日の情報は慎重に扱うのが賢明です。自分の利益を守るためにも、決断を下す前に必ず詳細を自分で確認してください。"
     },
     "taurus": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Taurus",
-      "horoscope": "Taurus, as you look ahead, you might encounter decisions that will have lasting impacts beyond the immediate future. Whether it's contemplating a new school for your children or considering a significant move across the country, these choices carry weight. Rest assured, you won't be navigating these waters solo; your family and loved ones will play a crucial role in shaping these important decisions!",
-      "horoscope_ja": "牡牛座の皆さん、これから先を見据えると、近い将来だけでなく、より長期的な影響を及ぼすような決断を迫られるかもしれません。お子さんの新しい学校選びや、国をまたぐ大移動など、これらの選択は大きな意味を持ちます。しかし、ご安心ください。あなたは決して一人でこの難局を乗り越える必要はありません。家族や大切な人たちが、これらの重要な決断を形作る上で、かけがえのない役割を果たしてくれるでしょう。"
+      "horoscope": "Today, Taurus, you may find yourself craving some alone time. The desire to retreat to the comfort of your home and avoid social interactions is likely to be strong. If this urge for solitude arises, embrace it; pushing yourself to engage with others won't benefit you. You might also experience some physical discomfort, so be sure to nourish your body with healthy foods and plenty of vitamin C.",
+      "horoscope_ja": "牡牛座のあなたは今日、一人になりたいという気持ちが強くなるかもしれません。自宅の快適な空間に引きこもり、人との交流を避けたいという欲求が強まるでしょう。もし孤独を求める気持ちが湧き上がってきたら、それを受け入れてください。無理に人と関わろうとしても、あなたのためにはなりません。また、体調不良を感じることもあるかもしれませんので、健康的な食事とビタミンCをたっぷり摂って、体を労わるようにしましょう。"
     },
     "gemini": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Gemini",
-      "horoscope": "Today could bring some emotional ups and downs for you, Gemini! People around you will likely hesitate to challenge your opinions or suggest that your ideas aren't original. You might find yourself feeling quite irritable. To avoid saying something you could regret later, consider jotting down your feelings instead. And if you feel compelled to express yourself, don't shy away from doing so in a public setting.",
-      "horoscope_ja": "今日は双子座のあなたにとって、感情の起伏が激しい一日になるかもしれません。周りの人は、あなたの意見に異議を唱えたり、あなたのアイデアが独創的ではないと指摘したりすることをためらうでしょう。あなたはかなりイライラするかもしれません。後で後悔するようなことを口にしないためにも、自分の気持ちを書き留めておくことを考えてみてください。そして、どうしても自分の気持ちを表現したいと思ったら、人前で遠慮せずに発言しましょう。"
+      "horoscope": "Today, Gemini, the theme is self-restraint. You may find yourself stirred by the questionable actions of others, stirring up feelings of anger that you've kept hidden for a while. While the urge to react might be strong, remember that acting on these feelings won't lead to resolution. The most effective way to navigate these intense emotions is through open dialogue, though be cautious as discussions could escalate into conflicts. Take a moment to breathe and count to ten before addressing anyone—it can make a difference!",
+      "horoscope_ja": "双子座のあなたにとって、今日のテーマは自制心です。他人の疑わしい行動に心を乱され、これまで抑え込んできた怒りの感情が湧き上がってくるかもしれません。反応したい衝動に駆られるかもしれませんが、感情に任せて行動しても解決には繋がらないことを覚えておきましょう。こうした激しい感情をうまく乗り切るには、率直な対話が効果的です。ただし、議論がエスカレートして衝突に発展する可能性もあるので注意が必要です。誰かに話しかける前に、少し深呼吸をして10まで数えてみましょう。きっと違いが生まれるはずです！"
     },
     "cancer": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Cancer",
-      "horoscope": "Cancer, it's time to stand your ground and advocate for what you believe in, even if it means challenging authority. It's essential to address any injustice, no matter how small. By expressing your thoughts, you not only assert your values but also earn the respect of those around you. This moment has been building for a while, and embracing it will bring you significant personal growth!",
-      "horoscope_ja": "蟹座の皆さん、今こそ自分の信念を貫き、たとえ権威に異議を唱えることになっても、自分の立場を主張する時です。どんなに小さな不正であっても、それに対処することは不可欠です。自分の考えを表明することで、自分の価値観を主張するだけでなく、周囲の人々の尊敬も得ることができます。この瞬間は長い間積み重ねられてきたものであり、それを受け入れることで、あなたは大きな成長を遂げるでしょう！"
+      "horoscope": "Today, you may find old feelings of anger and resentment resurfacing, possibly leading to moments of tears. Instead of resisting these emotions, seek a quiet space where you can express them freely. This emotional release is a natural part of your journey toward personal and spiritual development. By letting go of the past, you pave the way for new opportunities ahead. Tomorrow, you might awaken with a renewed sense of self!",
+      "horoscope_ja": "今日は、過去の怒りや恨みといった感情が再び湧き上がり、涙がこぼれることもあるかもしれません。しかし、そうした感情に抵抗するのではなく、静かな場所で自由に表現してみましょう。この感情の解放は、あなたの個人的な成長と精神的な成長の過程における自然な一部です。過去を手放すことで、あなたは未来への新たな可能性を切り開くことができるでしょう。明日、あなたは新たな自己認識を持って目覚めるかもしれません。"
     },
     "leo": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Leo",
-      "horoscope": "Leo, you've never been one to shy away from speaking your mind. Your candidness can sometimes land you in hot water, as your words have a way of stirring the pot. While your bold expressions can ease tension in tricky moments, consider that a gentle approach might serve you better at times. Why not give it a shot?",
-      "horoscope_ja": "獅子座のあなたは、自分の意見を率直に述べることをためらわないタイプですね。その率直さゆえに、時に厄介な事態に巻き込まれることもあるでしょう。あなたの大胆な表現は、難しい場面で緊張を和らげるのに役立つこともありますが、時には穏やかなアプローチの方がうまくいく場合もあるかもしれません。試してみてはいかがでしょうか？"
+      "horoscope": "Today, Leo, you might discover that a friend isn't as reliable as you believed. Signs of dishonesty are in the air, suggesting that someone could be withholding information or even being untruthful. While it's wise to remain cautious, try not to jump to conclusions about anyone. Instead, take the time to verify the details before accepting what someone says as truth. It's a good practice to follow regardless.",
+      "horoscope_ja": "今日、獅子座のあなたは、友人が思っていたほど頼りにならないことに気づくかもしれません。不誠実さの兆候が漂っており、誰かが情報を隠していたり、嘘をついている可能性を示唆しています。用心深くいることは賢明ですが、誰に対しても早合点しないようにしましょう。代わりに、誰かの言葉を真実として受け入れる前に、時間をかけて詳細を確認するようにしてください。これは、どんな場合でも実践すべき良い習慣です。"
     },
     "virgo": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Virgo",
-      "horoscope": "Today, Virgo, you might find yourself feeling annoyed with someone in your inner circle. You may wonder what gives them the right to behave this way, especially after all the time you've shared. Beneath the surface of any disagreement lies your genuine worry about the stability of your friendship. It's important to keep your cool and communicate your feelings calmly.",
-      "horoscope_ja": "今日、乙女座のあなたは、親しい友人の誰かにイライラするかもしれません。特に、これまで一緒に過ごしてきた時間を考えると、なぜ相手がそんな振る舞いをする権利があるのかと疑問に思うでしょう。表面的な意見の相違の裏には、友情の安定性に対するあなたの真摯な不安が隠されています。冷静さを保ち、落ち着いて自分の気持ちを伝えることが大切です。"
+      "horoscope": "Virgo, it seems there's some sneaky behavior afoot. Unscrupulous individuals may be attempting to twist circumstances for their own gain. Exercise caution! Avoid engaging in any \"political\" discussions, and hold back from sharing your thoughts or indulging in gossip. On a brighter note, your intuition is heightened, allowing you to easily identify those who are genuine.",
+      "horoscope_ja": "乙女座のあなたへ。何やら怪しい動きが起こっているようです。悪意のある人物が、自分の利益のために状況を歪めようとしているかもしれません。用心深く行動しましょう！政治的な議論には関わらず、自分の考えを述べたり、噂話に興じたりするのは控えてください。明るい兆しとしては、あなたの直感が研ぎ澄まされ、誠実な人を見分けることができるでしょう。"
     },
     "libra": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Libra",
-      "horoscope": "Today, Libra, you might feel a rebellious spark igniting within you. There's a creative force urging you to challenge the status quo, particularly in the realm of art. What has sparked this frustration with tradition? Perhaps a dream of an imitator profiting from your unique ideas has stirred your passion. If you were critiquing art, we would anticipate you championing the avant-garde.",
-      "horoscope_ja": "天秤座のあなた、今日は反骨精神が芽生え始めているかもしれません。特に芸術の分野において、現状に挑戦したいという創造的な衝動があなたを駆り立てています。伝統に対するこの不満は一体何から始まったのでしょうか？もしかしたら、あなたのユニークなアイデアを模倣して利益を得ている人物の夢が、あなたの情熱を掻き立てたのかもしれません。もしあなたが芸術批評家であれば、きっと前衛芸術を擁護するでしょう。"
+      "horoscope": "Libra, if you've been contemplating signing any legal documents, today is not the ideal time to proceed. Any agreements made now may contain perplexing terms and unclear wording that could work against you later. Additionally, it's best to avoid initiating or even planning any trips today. On the bright side, this is a perfect day for diving into a good book or engaging in some meditation.",
+      "horoscope_ja": "天秤座の皆さん、もし法的文書への署名を検討しているなら、今日は手続きを進めるのに最適な時期ではありません。今交わされる契約には、後々不利になるような、分かりにくい条項や不明瞭な表現が含まれている可能性があります。また、今日は旅行の計画や開始も避けた方が賢明です。良い面としては、今日は読書に没頭したり、瞑想にふけったりするのに最適な日です。"
     },
     "scorpio": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Scorpio",
-      "horoscope": "Scorpio, if your career mirrors that of your parents, today might spark some introspection about whether this was truly your decision or if it was destined. Are you on this path by choice? If not, consider what your true professional calling might be. A sense of rebellion stirs within you, igniting a desire for greater autonomy. You may find yourself seeking ways to carve out more freedom in your current job.",
-      "horoscope_ja": "蠍座のあなたへ。もしあなたのキャリアが両親のキャリアと似ているなら、今日はそれが本当に自分の決断だったのか、それとも運命づけられていたのかを深く考えるきっかけになるかもしれません。あなたは自分の意思でこの道を選んだのでしょうか？もしそうでないなら、本当の天職は何なのかを考えてみてください。反抗心が芽生え、より大きな自立を求める気持ちが湧き上がってくるでしょう。今の仕事で、もっと自由を手に入れる方法を模索するようになるかもしれません。"
+      "horoscope": "Financial situations may seem unclear and somewhat misleading for you today, Scorpio. It's not an ideal time to dive into investments, discuss salary adjustments, or switch financial institutions. Your dreams might be unsettling, but they probably stem from past anxieties rather than present threats. Take the time to jot them down; analyzing these symbols could reveal valuable insights about yourself.",
+      "horoscope_ja": "蠍座のあなたにとって、今日の金銭状況は不明瞭で、やや誤解を招くかもしれません。投資に踏み切ったり、給与調整について話し合ったり、金融機関を切り替えたりするには、今は理想的な時期ではありません。夢は不安を掻き立てるものかもしれませんが、それはおそらく現在の脅威ではなく、過去の不安から来ているのでしょう。夢を書き留めておきましょう。これらのシンボルを分析することで、あなた自身について貴重な洞察が得られるかもしれません。"
     },
     "sagittarius": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Sagittarius",
-      "horoscope": "Many individuals shape their views based on the insights of a select few who claim to be knowledgeable. Trends in thinking often emerge. Today, Sagittarius, you're feeling particularly intolerant of these trends. You might even feel the urge to express your frustration in a blunt manner to jolt the self-proclaimed intellectuals from their comfort zones. However, it's likely that such an outburst would only elicit a dismissive glance from them.",
-      "horoscope_ja": "多くの人は、知識人だと自称するごく一部の人々の見解に基づいて自分の考えを形成します。思考のトレンドはしばしば現れます。射手座のあなたは今日、こうしたトレンドに対して特に強い不満を感じているでしょう。自称知識人たちを居心地の良い場所から揺さぶるために、率直な言葉で不満をぶちまけたい衝動に駆られるかもしれません。しかし、そのような感情の爆発は、彼らから冷淡な視線を向けられるだけでしょう。"
+      "horoscope": "Today could bring some new faces into your world. If someone gives you an uneasy feeling, listen to your gut! There's a strong indication that at least one of these newcomers may not have the best intentions. It's not an ideal time to form any partnerships, tie the knot, or even pop the question. Consider postponing any plans to solidify relationships for a little while!",
+      "horoscope_ja": "今日は、あなたの世界に新しい顔ぶれが現れるかもしれません。もし誰かに違和感を覚えたら、直感を信じてください！これらの新参者のうち少なくとも一人は、あまり良い意図を持っていない可能性が高いです。今は、パートナーシップを結んだり、結婚したり、プロポーズをしたりするには理想的な時期ではありません。人間関係を固めるための計画は、しばらくの間延期することを検討しましょう！"
     },
     "capricorn": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Capricorn",
-      "horoscope": "Capricorn, if you have a passion for the arts, expect a wonderfully inspiring day ahead. You’ll find yourself eager to unite others in a creative project. Pay attention to these impulses. You may discover that you have a keen eye for spotting talent, or at the very least, you’ll be someone who can help elevate the abilities of those around you.",
-      "horoscope_ja": "山羊座の皆さん、もしあなたが芸術に情熱を傾けているなら、素晴らしいインスピレーションに満ちた一日が待っています。あなたは創造的なプロジェクトで人々を結びつけたいという強い衝動に駆られるでしょう。こうした衝動に注意を払ってください。あなたは才能を見抜く鋭い眼力を持っていることに気づくかもしれませんし、少なくとも、周囲の人々の能力を高める手助けができる人物になるでしょう。"
+      "horoscope": "You may rise today feeling a bit off, possibly lacking the energy to venture out, and the urge to stay cozy at home will be strong. Embracing this inclination might be wise. As a Capricorn, you could be feeling fatigued and slightly overwhelmed, making you more susceptible to any illnesses circulating right now. Make sure to hydrate with plenty of juices and prioritize some well-deserved rest. By tomorrow, you’re likely to feel significantly improved.",
+      "horoscope_ja": "今日は少し体調が優れず、外出する気力も湧かず、家でゆっくり過ごしたい気持ちが強くなるかもしれません。そんな気持ちを受け入れるのが賢明でしょう。山羊座のあなたは、疲労感や少しのストレスを感じやすく、流行している病気にかかりやすくなっている可能性があります。ジュースをたっぷり飲んで水分補給をし、十分な休息を優先しましょう。明日には、かなり体調が良くなっているはずです。"
     },
     "aquarius": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Aquarius",
-      "horoscope": "Aquarius, brace yourself for potential clashes with your partner or a close friend today. You might find yourself reacting more strongly than necessary, but remember, the emotional atmosphere of recent days has left you feeling a bit more exposed than usual. Typically, when faced with conflict, you have a tendency to be the first to yield. This time, however, resist that urge. Remember, putting others first can sometimes lead to sacrificing too much of yourself.",
-      "horoscope_ja": "水瓶座の皆さん、今日はパートナーや親しい友人との衝突に備えましょう。必要以上に感情的に反応してしまうかもしれませんが、ここ数日の感情的な状況によって、普段よりも少し不安を感じていることを覚えておいてください。普段、あなたは対立に直面すると、先に譲歩する傾向があります。しかし今回は、その衝動を抑えましょう。他者を優先すると、時に自分自身を犠牲にしすぎることになる場合があることを心に留めておいてください。"
+      "horoscope": "You may sense that a family member is keeping something under wraps today, creating a somewhat charged atmosphere. While your instinct as an Aquarius is to smooth things over and restore harmony, this may not be the best approach right now. It's wise to take a step back and allow the situation to unfold naturally. Those who are concealing something are unlikely to come forward.",
+      "horoscope_ja": "今日は、家族の誰かが何かを隠しているような気配を感じ、少し緊張した雰囲気になりそうです。水瓶座のあなたは、物事を円滑に進め、調和を取り戻したいという本能的な衝動に駆られますが、今はそれが最善策ではないかもしれません。一歩引いて、事態が自然に展開するのを待つのが賢明でしょう。何かを隠している人は、なかなか名乗り出てくれないものです。"
     },
     "pisces": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "sign": "Pisces",
-      "horoscope": "Today, Pisces, you may find yourself in a confrontational mood. After weeks of keeping your thoughts to yourself, the urge to voice your opinions—especially regarding matters beyond the family—has reached a boiling point. An outburst seems inevitable, so don’t hold back. Share your feelings openly; by tomorrow, you’ll likely find harmony restored among friends!",
-      "horoscope_ja": "魚座のあなたは今日、対立的な気分になるかもしれません。何週間も自分の考えを胸に秘めてきたため、特に家族以外の事柄に関して、意見を表明したいという衝動が沸点に達しています。感情の爆発は避けられないように思えるので、遠慮せずに自分の気持ちを率直に伝えましょう。そうすれば、明日には友人たちの間に調和が戻るでしょう！"
+      "horoscope": "Today, you may come across some rumors that could stir up feelings of anger within you. Trust your instincts; it’s likely that what you hear isn’t accurate. Be cautious and don’t accept everything at face value—verify the information before jumping to conclusions. There’s a sense of unrest floating around, Pisces, and when people are unhappy, they often express thoughts they don’t genuinely believe. Resist the urge to engage in conflict, as it could escalate the situation. If possible, carve out some time for yourself to reflect and recharge.",
+      "horoscope_ja": "今日は、怒りの感情を掻き立てるような噂を耳にするかもしれません。直感を信じてください。おそらく、耳にした情報は正確ではないでしょう。用心深く、鵜呑みにせず、結論を急ぐ前に情報を確認してください。魚座の皆さん、周囲には不安感が漂っています。人は不満を抱えている時、本心とは裏腹な考えを口にすることがよくあります。対立に巻き込まれると事態が悪化する可能性があるため、そうした衝動を抑えましょう。可能であれば、少し時間を取って、自分自身を見つめ直し、エネルギーを充電してください。"
     }
   }
 }
