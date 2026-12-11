@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-10T07:13:04.561Z",
-  "jst_date": "2026-12-10",
+  "updated_at": "2026-12-11T07:58:00.743Z",
+  "jst_date": "2026-12-11",
   "timezone": "Asia/Tokyo",
   "horoscopes": {
     "aries": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Aries",
-      "horoscope": "Aries, today could be filled with a flurry of errands that may test your patience. You might encounter heavy traffic, struggle to locate what you're after, or find it challenging to connect with those you need to speak with. Since these situations are out of your hands, consider shifting your focus elsewhere. It's an ideal day to cozy up at home and delve into research on topics that could benefit you in the future.",
-      "horoscope_ja": "牡羊座のあなたにとって、今日はやらなければならない用事が山積みで、忍耐力が試されるかもしれません。渋滞に巻き込まれたり、探しているものが見つからなかったり、連絡を取りたい人となかなか繋がらなかったりするかもしれません。こうした状況はあなたの力ではどうにもならないので、意識を別のことに向けてみましょう。今日は家でゆっくり過ごし、将来に役立つようなテーマについてじっくり調べてみるのに最適な日です。"
+      "horoscope": "Today, Aries, you may find yourself surrounded by a stabilizing energy that could dampen your fiery spirit. No matter the circumstances, ensure that your inner flame remains alive. Your vibrant energy is a valuable asset to those around you, inspiring them to embrace change. Stand your ground and be a champion in your endeavors. Ultimately, the only approval you need is your own, so focus on delivering your best performance.",
+      "horoscope_ja": "牡羊座の皆さん、今日は、あなたの情熱的な精神を少し抑えてしまうような、安定をもたらすエネルギーに囲まれているかもしれません。どんな状況であっても、内なる炎を絶やさないようにしましょう。あなたの活気に満ちたエネルギーは、周囲の人々にとって貴重な財産であり、変化を受け入れるよう彼らを鼓舞します。自分の信念を貫き、努力の成果を存分に発揮してください。最終的に、あなたに必要な承認はあなた自身の承認だけです。ですから、最高のパフォーマンスを発揮することに集中しましょう。"
     },
     "taurus": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Taurus",
-      "horoscope": "Today, Taurus, your grounded nature and wise judgment will shine brightly. You may notice that those around you are feeling a bit anxious or unsettled, and your guidance could be just what they need to regain their footing. A dear friend or partner might face some financial challenges, and they may turn to you for support. While it's not the ideal time for lending money, it's a perfect opportunity for you to assist others in discovering their own paths to resolution.",
-      "horoscope_ja": "牡牛座のあなたにとって、今日は地に足の着いた性格と賢明な判断力が輝きを放つでしょう。周囲の人々が少し不安や動揺を感じていることに気づくかもしれません。そんな時、あなたの導きが彼らが立ち直るために必要なものとなるでしょう。親しい友人やパートナーが経済的な困難に直面し、あなたに助けを求めるかもしれません。お金を貸すには理想的な時期ではありませんが、あなたが他者が自ら解決策を見つける手助けをする絶好の機会です。"
+      "horoscope": "Today, Taurus, it's time to tackle important issues head-on, particularly those related to love and your emotional well-being. You possess all the information necessary to support your stance. With a wealth of evidence at your disposal, don't hesitate to express yourself. Your emotions are powerful and should not be overlooked. Trust your instincts above all else and let them guide your decisions.",
+      "horoscope_ja": "牡牛座の皆さん、今日は重要な問題、特に恋愛や心の健康に関わる問題に正面から取り組むべき時です。あなたは自分の立場を裏付けるために必要な情報をすべて持っています。豊富な証拠を手にしているのですから、ためらわずに自分の意見を表明しましょう。あなたの感情は力強く、決して軽視すべきではありません。何よりもまず自分の直感を信じ、それに導かれて決断を下してください。"
     },
     "gemini": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Gemini",
-      "horoscope": "Gemini, you may encounter some issues at home—be it plumbing, electrical, or phone-related—that will require the expertise of professionals. This could be a bit bothersome, as you'll have unfamiliar faces coming and going throughout the day, and you or your family members might feel stuck at home while you have other commitments. Remember to keep your cool and avoid directing your irritation towards others. This situation will resolve itself by tomorrow!",
-      "horoscope_ja": "双子座のあなたへ。ご自宅で配管、電気、電話など、専門家の助けが必要となるような問題が発生するかもしれません。日中、見慣れない人が出入りするため、少し面倒に感じるかもしれません。また、他の用事があるにもかかわらず、あなたやご家族が家に閉じ込められているように感じることもあるでしょう。冷静さを保ち、イライラを他人にぶつけないように心がけてください。この状況は明日には解決するはずです！"
+      "horoscope": "Today, as you share your thoughts, you might sense that someone is throwing obstacles your way, Gemini. Much like a child at the shore, you may feel exposed and vulnerable. However, harness one of your most valuable assets – your intellect – to navigate through these challenges. Your knack for cleverness will serve as your strongest weapon against any opposition.",
+      "horoscope_ja": "今日、双子座のあなたは自分の考えを述べる際に、誰かがあなたに障害を投げかけているように感じるかもしれません。まるで海岸で遊ぶ子供のように、あなたは無防備で傷つきやすいと感じるでしょう。しかし、あなたの最も貴重な財産の一つである知性を活用して、これらの困難を乗り越えましょう。あなたの機転の利く才能は、あらゆる敵対勢力に対する最強の武器となるはずです。"
     },
     "cancer": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Cancer",
-      "horoscope": "Today, you may receive an unexpected and frustrating message, whether it's a letter or a phone call. Don't worry, Cancer; this isn't catastrophic news. Instead, it's likely to be those annoying little hurdles that require more effort from you than anticipated. You might encounter some glitches with your gadgets, like computers or smartphones. Stay calm and tackle these challenges head-on. Getting worked up won't do you any good.",
-      "horoscope_ja": "今日は、手紙か電話で、予期せぬ、そして少しイライラするようなメッセージを受け取るかもしれません。でも、蟹座のあなた、心配しないでください。これは大惨事ではありません。むしろ、予想以上に努力が必要になる、ちょっとした厄介な障害のようなものです。パソコンやスマートフォンなどの機器に不具合が生じるかもしれません。落ち着いて、これらの課題に正面から取り組みましょう。イライラしても何の得にもなりません。"
+      "horoscope": "Today, Cancer, you may find your world feeling a bit turbulent, as if your boat is being tossed about. Stay alert, as you might feel like you're on the verge of losing your grip on what matters most. It's essential to find your footing and seek stability to navigate through the emotional waves that may arise. Expect some home-related matters and concerns about belongings to come to the forefront, possibly in a surprising way. Trust your instincts and let your heart guide you to the solutions you seek.",
+      "horoscope_ja": "蟹座のあなたにとって、今日は少し世界が荒れ狂っているように感じるかもしれません。まるで船が激しく揺さぶられているかのようです。最も大切なものを見失いそうになるかもしれないので、気を引き締めてください。感情の波を乗り越えるためには、しっかりと地に足をつけて安定を保つことが不可欠です。家事や持ち物に関する問題が、思いがけない形で表面化するかもしれません。自分の直感を信じ、心の声に耳を傾けて解決策を見つけてください。"
     },
     "leo": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Leo",
-      "horoscope": "Today, Leo, you might encounter an unexpected disruption in your daily routine that could be quite bothersome. A friend may reach out for guidance, and you might feel compelled to assist them, temporarily sidelining your own tasks. Try not to let frustration get the best of you; you may find yourself wishing you had been more patient later on. Additionally, be prepared for potential hiccups with your gadgets, such as computers or smartphones.",
-      "horoscope_ja": "獅子座のあなたにとって、今日は日々のルーティンに予期せぬ混乱が生じ、少々厄介な事態に見舞われるかもしれません。友人が助けを求めて連絡してくる可能性があり、あなたは一時的に自分の仕事を後回しにして、友人を助けざるを得ないと感じるかもしれません。しかし、イライラに負けないように気をつけましょう。後になって、もっと忍耐強く対応しておけばよかったと後悔することになるかもしれません。また、パソコンやスマートフォンなどの電子機器に不具合が生じる可能性もあるので、備えておきましょう。"
+      "horoscope": "Take a moment to find your inner peace, Leo. Today is filled with rich sensual experiences that may stir your feelings. Be prepared to engage with all your senses, as they will be your gateways to fresh insights. Avoid rushing into decisions; instead, embrace a calm and open mindset to fully absorb what the universe has to offer.",
+      "horoscope_ja": "獅子座のあなた、少し時間を取って心の平安を見つけてください。今日は、あなたの感情を揺さぶるような、豊かで官能的な体験に満ちています。五感をフルに活用する準備をしましょう。五感は、新たな洞察への扉を開く鍵となるでしょう。焦って決断を下すのではなく、穏やかでオープンな心構えで、宇宙がもたらすものすべてを吸収してください。"
     },
     "virgo": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Virgo",
-      "horoscope": "Today, you may find your momentum stalling, Virgo. Technical glitches with computers, phones, or other gadgets could disrupt your plans, leading to some frustration. While you typically maintain your composure, you might feel the urge to lose your temper today. It's important to stay calm, as this situation is likely to resolve itself by tomorrow. Remember, you don't want to add to anyone else's stress.",
-      "horoscope_ja": "今日は、乙女座のあなたにとって、勢いが失速するかもしれません。パソコンや電話、その他の機器の不具合で計画が狂い、イライラすることもあるでしょう。普段は冷静さを保てるあなたですが、今日は怒りがこみ上げてくるかもしれません。しかし、この状況は明日には解決する可能性が高いので、落ち着いて対処することが大切です。周りの人に余計なストレスを与えないように気をつけましょう。"
+      "horoscope": "Today is your moment to truly stand out, Virgo. The universe is aligning in your favor, urging you to take decisive action without second-guessing yourself. Your feelings are guiding you, with your heart closely trailing behind. Embrace these influences like a captivating melody. This marks the beginning of an exhilarating journey filled with new experiences. Now is the perfect time for you to take the reins.",
+      "horoscope_ja": "今日は乙女座のあなたにとって、真に輝くチャンスです。宇宙はあなたに味方し、迷うことなく決断力を持って行動するよう促しています。あなたの感情があなたを導き、心もそれに寄り添っています。これらの影響を、魅惑的なメロディーのように受け入れてください。これは、新しい経験に満ちた刺激的な旅の始まりです。今こそ、あなたが主導権を握る絶好の機会です。"
     },
     "libra": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Libra",
-      "horoscope": "Today, Libra, you may encounter unexpected hiccups with your travel arrangements. Be prepared for possible alterations in flight schedules, vehicle issues, or heavy traffic. If possible, it might be wise to postpone any travel plans, as the stress could linger throughout your day. Instead, consider embracing a cozy day indoors with a good book, particularly one that delves into scientific or metaphysical themes.",
-      "horoscope_ja": "天秤座の皆さん、今日は旅行の予定で予期せぬトラブルに見舞われるかもしれません。フライトスケジュールの変更、車のトラブル、交通渋滞などに備えてください。可能であれば、旅行の予定は延期するのが賢明でしょう。ストレスが一日中続く可能性があるからです。代わりに、家でゆっくりと読書を楽しむのも良いでしょう。特に、科学や形而上学的なテーマを扱った本がおすすめです。"
+      "horoscope": "Libra, your feelings and heart are aligned, but they might not be aligned with your desires. You may find yourself reflecting on a past experience that once brought you joy, but now feels more like a source of discomfort. It's important to concentrate on the here and now, allowing the past to fade into memory.",
+      "horoscope_ja": "天秤座の皆さん、あなたの感情と心は一致していますが、それはあなたの願望とは一致していないかもしれません。かつて喜びをもたらしてくれた過去の経験を振り返ると、今では不快感の源のように感じられるかもしれません。過去は記憶の中に消え去り、今この瞬間に集中することが大切です。"
     },
     "scorpio": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Scorpio",
-      "horoscope": "Disputes regarding finances could arise today, Scorpio. These may not pertain to your personal finances but rather funds associated with a collective you're part of. It's wise to approach these discussions with a rational mindset. Today isn't ideal for pursuing new ambitions or establishing concrete plans—hold off for a day or two. Jumping in now might lead to setbacks, interruptions, or conflicts.",
-      "horoscope_ja": "蠍座の皆さん、今日は金銭面での争いが起こるかもしれません。これは個人の財政ではなく、あなたが所属する団体の資金に関することかもしれません。こうした話し合いには、理性的な心構えで臨むのが賢明です。今日は新たな目標を追求したり、具体的な計画を立てたりするには適していません。1、2日待ってみましょう。今行動を起こすと、挫折や中断、衝突につながる可能性があります。"
+      "horoscope": "Embrace your innate sensuality and nurturing nature, Scorpio. Trust your intuition to guide you. When challenges arise, remind yourself of your remarkable ability to remain composed. This skill is not only vital but also crucial for sustaining balance in any circumstance. Stay grounded and steady; your peace of mind relies on it.",
+      "horoscope_ja": "蠍座のあなた、生まれ持った官能性と育む性質を存分に発揮してください。直感を信じて、困難に直面した時は、冷静さを保つというあなたの素晴らしい能力を思い出してください。この能力は、どんな状況でもバランスを保つために不可欠であり、非常に重要です。地に足をつけて、落ち着いていてください。心の平安は、まさにこの能力にかかっています。"
     },
     "sagittarius": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Sagittarius",
-      "horoscope": "Today, you might find yourself at odds with a business or romantic partner, and what starts as a simple disagreement could escalate into a full-blown argument. This won't benefit your relationship, Sagittarius. If you sense even a slight difference in opinion, make an effort to address it calmly before emotions flare. Aim to remain objective and consider the other person's perspective. Avoid allowing a trivial conflict to evolve into a battle for dominance.",
-      "horoscope_ja": "今日は、仕事仲間や恋人と意見が食い違うかもしれません。ちょっとした意見の相違が、本格的な口論に発展する可能性もあります。射手座のあなたにとって、これは関係にとって良いことではありません。たとえ些細な意見の相違でも、感情が爆発する前に冷静に対処するよう努めましょう。客観性を保ち、相手の立場を考慮するように心がけてください。些細な衝突が、主導権争いに発展しないように注意しましょう。"
+      "horoscope": "Today, Sagittarius, establishing a strong foundation is likely to be crucial for you. Relationships could either flourish or falter based on your approach. Remember, it's often the patient and persistent player who emerges victorious in the end. Mere words won't take you far; focus on meaningful actions instead. Remember, half-hearted attempts will only lead to disappointing outcomes.",
+      "horoscope_ja": "射手座のあなたにとって、今日はしっかりとした基盤を築くことが非常に重要になるでしょう。人間関係はあなたの接し方次第で、うまくいくか、あるいはうまくいかなくなるかが決まります。忍耐強く粘り強い人が最終的に勝利を収めることが多いということを覚えておいてください。言葉だけでは何も得られません。意味のある行動に集中しましょう。中途半端な努力は、失望に終わるだけです。"
     },
     "capricorn": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Capricorn",
-      "horoscope": "Today, your travel plans may face unexpected hurdles due to factors outside your influence. You might need to delay your journey, which could be quite frustrating, especially since you've been eager to embark on this adventure. Remember, there's no need to second-guess the universe or let this situation drive you to distraction. Any obstacles you encounter today could ultimately turn out to be hidden advantages.",
-      "horoscope_ja": "今日、あなたの旅行計画は、あなたの力ではどうにもならない要因によって、予期せぬ障害に直面するかもしれません。旅を延期せざるを得なくなる可能性があり、特にこの冒険を心待ちにしていただけに、非常に残念なことでしょう。しかし、宇宙の摂理を疑ったり、この状況に気を取られたりする必要はありません。今日遭遇するどんな障害も、最終的には隠れた利点となる可能性があるのです。"
+      "horoscope": "Even if it feels like chaos is swirling around you, Capricorn, trust in your ability to navigate through it. Your steady and practical approach is your greatest asset. Remember, the effort you put into meticulously planning and paying attention to the finer points is about to pay off. Today, you’ll particularly notice the fruits of your hard work in matters of the heart, aesthetics, and your innermost feelings.",
+      "horoscope_ja": "山羊座のあなた、たとえ周囲が混沌としているように感じても、それを乗り越える力があると信じてください。あなたの着実で現実的なアプローチこそが、最大の強みです。綿密な計画を立て、細部にまで気を配ってきた努力が、まもなく報われるでしょう。今日は特に、恋愛、美意識、そして心の奥底にある感情といった分野で、あなたの努力の成果を実感できるはずです。"
     },
     "aquarius": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Aquarius",
-      "horoscope": "Tonight, Aquarius, you might find your sleep interrupted by a troubling dream. Today, you could come across unsettling news regarding finances, whether it's related to your own money, a friend's, an organization you're part of, or even the broader economic landscape. Before you let anxiety take over, take a moment to seek clarity; chances are, the information may not be accurate.",
-      "horoscope_ja": "今夜、水瓶座のあなたは、不安な夢に悩まされ、眠りを妨げられるかもしれません。今日は、あなた自身のお金、友人のお金、所属する組織、あるいはより広範な経済情勢など、金銭面に関する不安なニュースに遭遇する可能性があります。不安に駆られる前に、少し時間を取って状況を把握しましょう。その情報は正確ではない可能性が高いからです。"
+      "horoscope": "Get ready for a whirlwind, Aquarius! You're approaching a pivotal moment in your emotional journey, and it might feel like a heavy burden is weighing you down. It’s as if you’re caught in quicksand, struggling to break free. But don’t despair—reach for something solid to help you lift yourself up. Elevate your viewpoint and rise above the challenges you face.",
+      "horoscope_ja": "水瓶座の皆さん、これから激動の時期がやってきますよ！感情の旅路において、あなたは重要な転換期を迎えようとしています。まるで重い荷物がのしかかっているように感じるかもしれません。流砂に捕まって、そこから抜け出そうともがいているような感覚でしょう。でも、絶望しないでください。自分を奮い立たせてくれる確かなものに手を伸ばしましょう。視点を高め、目の前の困難を乗り越えてください。"
     },
     "pisces": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sign": "Pisces",
-      "horoscope": "Today, you might find it challenging to wrap up your tasks. A conflict with family members could lead you to feel isolated, as if everyone is opposing you. However, that's not the case, dear Pisces. Aim to remain impartial and open to different perspectives, avoiding any escalation into a battle of wills. Keep your composure, take a moment to breathe deeply, and engage in dialogue with those around you. You may be pleasantly surprised by the outcome!",
-      "horoscope_ja": "今日は、やるべきことを片付けるのが難しいと感じるかもしれません。家族との衝突で、まるで皆が自分に反対しているかのように、孤立感を覚えるかもしれません。しかし、親愛なる魚座の皆さん、実際はそうではありません。公平な立場を保ち、様々な視点に耳を傾け、意志のぶつかり合いに発展させないように心がけましょう。冷静さを保ち、深呼吸をして、周囲の人々と対話してみてください。きっと嬉しい驚きがあるはずです！"
+      "horoscope": "Pisces, amidst a whirlwind of emotional upheavals, the last thing you want is another drama. Yet, it seems one is on the horizon. An extraordinary romantic situation is reaching its climax, stirring up your feelings once more. Take a moment to pause, brace yourself for the impact, and then move forward with caution. If you sense that you're on the verge of losing your temper with someone, it's best to step back and remove yourself from the scenario.",
+      "horoscope_ja": "魚座のあなたにとって、感情の激動の渦中にいる今、これ以上ドラマチックな展開は望ましくないでしょう。しかし、どうやらそれはすぐそこまで迫っているようです。特別な恋愛関係がクライマックスを迎え、あなたの感情を再びかき立てています。少し立ち止まり、その衝撃に備え、慎重に進みましょう。もし誰かに腹を立てそうになったら、一歩引いてその場から離れるのが最善です。"
     }
   }
 }
