@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:38:48.084Z",
+  "updated_at": "2026-12-16T08:14:36.453Z",
   "jst_date": "2026-12-16",
   "timezone": "Asia/Tokyo",
   "horoscopes": {
@@ -25,7 +25,7 @@
       "date": "2026-12-16",
       "sign": "Cancer",
       "horoscope": "Complete any unfinished tasks from yesterday, Cancer. Dedicate your morning to strategizing, your afternoon to putting plans into action, and your evening to unwinding. Stay mindful of both your time and your physical and mental boundaries. Ground your lofty dreams with a practical approach to your objectives. Consider taking a moment to polish your car or reinforce that fabric with an extra stitch. These small efforts will pay off significantly in the future.",
-      "horoscope_ja": "蟹座の皆さん、昨日やり残したタスクはすべて片付けましょう。午前中は戦略立案に、午後は計画の実行に、そして夜はリラックスに時間を費やしてください。時間だけでなく、身体的・精神的な限界にも気を配りましょう。壮大な夢を現実的な目標設定で実現させましょう。車を磨いたり、布地を縫い目一つ追加したりする時間を作ってみてください。こうした小さな努力が、将来大きな成果となって返ってくるでしょう。"
+      "horoscope_ja": "蟹座の皆さん、昨日やり残したタスクはすべて片付けましょう。午前中は戦略立案に、午後は計画の実行に、そして夜はリラックスに時間を費やしてください。時間だけでなく、身体的・精神的な限界にも気を配りましょう。壮大な夢を現実的な目標設定で実現させましょう。車を磨いたり、布地を補強するために一針縫い足したりする時間を作ってみてください。こうした小さな努力が、将来大きな成果となって返ってくるでしょう。"
     },
     "leo": {
       "date": "2026-12-16",
@@ -43,7 +43,7 @@
       "date": "2026-12-16",
       "sign": "Libra",
       "horoscope": "Today might present some challenges for you, Libra, as you find it difficult to kick things off. Consider using this time to strategize instead. Approach your actions with a sense of realism and mindfulness. Keep in mind the necessary steps to achieve your objectives. If uncertainty arises, opt for the safer option, as you'll discover ample support along that journey. Avoid distractions and maintain your focus on your goals.",
-      "horoscope_ja": "天秤座のあなたにとって、今日は物事を始めるのが難しい日かもしれません。この機会に戦略を練ってみてはいかがでしょうか。現実的かつ意識的に行動し、目標達成に必要な手順を常に意識してください。もし不安が生じた場合は、より安全な選択肢を選びましょう。そうすれば、きっと多くのサポートを得られるはずです。気を散らすものを避け、目標に集中し続けてください。"
+      "horoscope_ja": "天秤座のあなたにとって、今日は物事を始めるのが難しい日かもしれません。この機会に戦略を練ってみてはいかがでしょうか。現実的かつ意識的に行動し、目標達成に必要な手順を常に念頭に置いてください。もし不安が生じた場合は、より安全な選択肢を選びましょう。そうすれば、きっと多くのサポートを得られるはずです。気を散らすものを避け、目標に集中し続けてください。"
     },
     "scorpio": {
       "date": "2026-12-16",
@@ -73,7 +73,7 @@
       "date": "2026-12-16",
       "sign": "Pisces",
       "horoscope": "Today, Pisces, focus on grounding your emotions. You often find yourself on a rollercoaster ride, experiencing exhilarating highs followed by deep lows. It's time to give your mind and body a moment to breathe. Consider taking a peaceful stroll in nature to help center yourself. Ensure that your decisions are thoughtful and deliberate. Before engaging with others, take a moment to regain emotional balance.",
-      "horoscope_ja": "今日は、魚座の皆さん、感情を落ち着かせることに集中しましょう。あなたはしばしば、高揚感の後に深い絶望感を経験するジェットコースターのような気分に陥りがちです。心と体に少し休息を与えてあげましょう。心を落ち着かせるために、自然の中を静かに散歩してみてはいかがでしょうか。決断は慎重に、そして熟慮の上で行いましょう。人と関わる前に、少し時間を取って感情のバランスを取り戻してください。"
+      "horoscope_ja": "今日は、魚座の皆さん、感情を落ち着かせることに集中しましょう。あなたはしばしば、高揚感の後に深い絶望感を経験するジェットコースターのような気分に陥りがちです。心と体に少し休息を与えましょう。心を落ち着かせるために、自然の中を静かに散歩してみてはいかがでしょうか。決断は慎重に、そして熟慮の上で行いましょう。人と関わる前に、少し時間を取って感情のバランスを取り戻してください。"
     }
   }
 }
