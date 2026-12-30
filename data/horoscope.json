@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-30T21:54:39.470Z",
+  "updated_at": "2026-12-30T23:03:49.049Z",
   "jst_date": "2026-12-31",
   "timezone": "Asia/Tokyo",
   "horoscopes": {
     "aries": {
       "date": "2026-12-31",
       "sign": "Aries",
-      "horoscope": "Aries, your day may be packed with competing demands from people and projects, while your mind drifts and motivation runs low. Rather than forcing a straight path forward, lean on creativity. Stay adaptable, welcome others’ suggestions, and explore even the most unexpected approaches to whatever needs solving.",
-      "horoscope_ja": "牡羊座のあなたへ。今日は人やプロジェクトからの様々な要求に追われ、心が散漫になり、モチベーションが低下するかもしれません。無理に一直線に進むのではなく、創造性を発揮しましょう。柔軟な姿勢を保ち、他人の提案を受け入れ、解決すべき問題に対して、思いもよらないアプローチを模索してみてください。"
+      "horoscope": "Aries, your day may be crowded with competing tasks and requests, even as a hazy, low-energy mood makes it tough to get moving. Rather than forcing a conventional solution, let your imagination lead. Stay adaptable, welcome others’ suggestions, and explore even the most unexpected approaches to whatever needs your attention.",
+      "horoscope_ja": "牡羊座のあなたへ。今日は、様々な仕事や依頼が山積みで、頭がぼんやりしてやる気が出ないかもしれません。しかし、無理に型にはまった解決策に固執するのではなく、想像力を働かせてみましょう。柔軟な姿勢を保ち、他人の提案を受け入れ、どんなに意外なアプローチでも試してみましょう。"
     },
     "taurus": {
       "date": "2026-12-31",
       "sign": "Taurus",
-      "horoscope": "Taurus, today has the makings of a bright and productive day. A little tension may surprisingly sharpen your focus and help you move things forward. The day’s relaxed energy also opens the door to creative pursuits—make room to explore what inspires you. In love, keep your feet on the ground: you and someone you’re drawn to may see the relationship differently. Be open and clear in your conversations.",
-      "horoscope_ja": "牡牛座のあなたにとって、今日は明るく実り多い一日になりそうです。少しの緊張感が、意外にも集中力を高め、物事を前に進める助けとなるでしょう。今日の穏やかなエネルギーは、創造的な活動への扉も開きます。あなたを刺激するものを探求する時間を作りましょう。恋愛においては、地に足をつけてください。あなたと惹かれている相手は、関係に対する見方が異なるかもしれません。会話では、率直かつ明確に意思を伝えましょう。"
+      "horoscope": "Taurus, this has the makings of a wonderful day. An unexpected bit of pressure could sharpen your focus and help you make real progress. The day’s easygoing energy also opens space to explore your creative side. In matters of the heart, keep your feet on the ground: you and someone you’re drawn to may see the relationship differently. Be honest, clear, and open in your conversations.",
+      "horoscope_ja": "牡牛座のみなさん、今日は素晴らしい一日になりそうです。予期せぬプレッシャーが集中力を高め、大きな進歩につながるかもしれません。穏やかな一日のエネルギーは、あなたの創造性を探求する余地も広げてくれるでしょう。恋愛に関しては、地に足をつけて考えましょう。あなたと惹かれている相手は、関係に対する見方が異なる可能性があります。会話では、正直に、明確に、そしてオープンに接することが大切です。"
     },
     "gemini": {
       "date": "2026-12-31",
       "sign": "Gemini",
-      "horoscope": "Gemini, today invites you to loosen your grip and trust your inner knowing. You have a sense of what you want, but relying on logic alone could cause you to overlook insights that emerge when you pause and tune in. Be open with others about tender subjects, and allow yourself to lower your defenses. Give your thoughts room to wander freely.",
-      "horoscope_ja": "双子座のあなたへ、今日は肩の力を抜いて、内なる声に耳を傾けてみましょう。自分が何を望んでいるかは分かっているはずですが、論理だけに頼っていると、立ち止まって内なる声に耳を傾けたときに浮かび上がる洞察を見逃してしまうかもしれません。デリケートな話題についても、周りの人に心を開いて話してみましょう。そして、自分の心の壁を少し下げてみてください。思考が自由にさまよう余地を与えてあげましょう。"
+      "horoscope": "Gemini, ease your grip and allow things to unfold. You already have a sense of what you want—trust your intuition to guide you. If you rely only on logic, you may overlook insights that emerge when you pause and tune in to yourself. Open up to others about sensitive matters, and let your defenses soften. Give your thoughts room to wander freely.",
+      "horoscope_ja": "双子座のみなさん、肩の力を抜いて、物事が自然に展開するに任せましょう。あなたはすでに自分が何を望んでいるのか分かっています。直感を信じて、その道を進んでください。論理だけに頼っていると、立ち止まって自分自身と向き合った時に得られる洞察を見落としてしまうかもしれません。デリケートな問題についても、周りの人に心を開いて、警戒心を解きましょう。思考が自由に巡る余地を与えてください。"
     },
     "cancer": {
       "date": "2026-12-31",
       "sign": "Cancer",
-      "horoscope": "Cancer, the day is looking especially bright for you, with circumstances seemingly falling into place. You’re likely to attract extra attention and may find yourself the subject of warm, complimentary conversations. The main challenge could arise in close relationships, where romantic matters may feel more serious and practical than usual. Approach them with patience and honesty.",
-      "horoscope_ja": "蟹座のあなたにとって、今日は特に明るい一日になりそうです。物事が順調に進み、注目を集めるでしょう。温かい褒め言葉をかけられる機会も多くなるかもしれません。主な課題は、親密な人間関係において生じる可能性があります。恋愛関係がいつもより深刻で現実的なものに感じられるかもしれません。忍耐と誠実さを持って、これらの問題に取り組んでください。"
+      "horoscope": "Cancer, this is a day when life seems to move smoothly in your favor. You’re likely to attract extra attention and may find yourself the subject of warm, complimentary conversations. The main challenge could arise in close relationships, where deeper connections may feel more complicated. Romance, in particular, may shift toward a more serious and practical mood.",
+      "horoscope_ja": "蟹座のあなたにとって、今日は人生が順調に進む日となるでしょう。注目を集めやすく、温かい褒め言葉の会話に巻き込まれるかもしれません。主な課題は親密な人間関係にあり、より深い繋がりが複雑に感じられる可能性があります。特に恋愛においては、より真剣で現実的なムードへと変化するかもしれません。"
     },
     "leo": {
       "date": "2026-12-31",
       "sign": "Leo",
-      "horoscope": "Leo, you may find your energy running low today, making it tough to get moving in the morning. Romance could feel unsettled: part of you is ready to make plans, while another is drifting and unsure. With your feelings pulling in different directions, choosing a clear next step may be challenging.",
-      "horoscope_ja": "獅子座のあなた、今日はエネルギーが不足しがちで、朝からなかなか動き出せないかもしれません。恋愛面では不安定な状態が続くでしょう。計画を立てたい気持ちと、漠然とした不安が入り混じり、気持ちが揺れ動くため、次のステップを明確に決めるのは難しいかもしれません。"
+      "horoscope": "Leo, you may find your energy running low today, making it tough to get moving in the morning. Romance could feel a little unsettled: part of you is ready to make plans, while another feels dreamy and unsure. With those impulses pulling in different directions, choosing a clear next step may take patience.",
+      "horoscope_ja": "獅子座のあなた、今日はエネルギーが不足しがちで、朝からなかなか動き出せないかもしれません。恋愛面では、少し不安定な状態が続くでしょう。計画を立てたい気持ちと、夢見心地で不安な気持ちが入り混じり、相反する衝動に揺れ動くため、明確な次のステップを決めるには忍耐が必要になるかもしれません。"
     },
     "virgo": {
       "date": "2026-12-31",
       "sign": "Virgo",
-      "horoscope": "Romance is flowing in your favor, Virgo, making it easier to feel fully yourself with a partner. Let your sensual, affectionate side take the lead—plan a candlelit meal and open up about the dreams and desires closest to your heart. If someone you’re seeing can’t meet you in this warm, expressive mood, consider whether a more compatible romantic connection may be out there.",
-      "horoscope_ja": "乙女座のあなたにとって、恋愛運は絶好調です。パートナーといる時、ありのままの自分を表現しやすくなっています。官能的で愛情深い一面を前面に出し、キャンドルライトディナーを計画したり、心に秘めた夢や願望を打ち明けてみましょう。もし、交際相手があなたの温かく表現豊かな気分に応えられないなら、もっと相性の良い恋愛関係が他にないか考えてみてください。"
+      "horoscope": "Romance is flowing smoothly for you now, Virgo, and relationships may feel like a place where you can be fully yourself. Let your affectionate, dreamy side take the lead: plan a candlelit meal and open up about the desires you hold closest. If your partner isn’t receptive to this warmth and intimacy, it may be worth seeking a connection that better matches your romantic spirit.",
+      "horoscope_ja": "乙女座のあなたにとって、今は恋愛運が順調に進んでいます。恋愛関係は、ありのままの自分を表現できる場所のように感じられるでしょう。愛情深く夢見がちな一面を前面に出して、キャンドルライトディナーを計画したり、心の中に秘めている願望を打ち明けたりしてみましょう。もしパートナーがこうした温かさや親密さを受け入れてくれない場合は、あなたのロマンチックな感性に合った、より相性の良い相手を探すのも良いかもしれません。"
     },
     "libra": {
       "date": "2026-12-31",
       "sign": "Libra",
-      "horoscope": "Libra, restless energy may surround you today, with pressure seeming to come from every direction. You might find yourself caught between options, unsure which way to turn. Pause, breathe, and give yourself time to assess the situation before taking action. Resist impulsive choices, particularly in matters of the heart.",
-      "horoscope_ja": "天秤座のあなたへ。今日は落ち着きのないエネルギーに包まれ、あらゆる方向からプレッシャーを感じるかもしれません。選択肢に迷い、どちらに進むべきか分からなくなることもあるでしょう。行動を起こす前に、一度立ち止まり、深呼吸をして、状況をじっくりと見極める時間を取りましょう。特に恋愛においては、衝動的な選択は避けてください。"
+      "horoscope": "Libra, restless energy may surround you today, with pressure seeming to come from every direction. You could find yourself wavering over what to do next, but rushing to decide won’t help. Pause, take a breath, and consider your options carefully before making a move. Be especially thoughtful in matters of the heart, where an impulsive choice could lead to regret.",
+      "horoscope_ja": "天秤座のみなさん、今日は落ち着きのないエネルギーに包まれ、あらゆる方向からプレッシャーを感じるかもしれません。次に何をすべきか迷ってしまうかもしれませんが、焦って決断しても解決にはなりません。立ち止まり、深呼吸をして、行動を起こす前に選択肢を慎重に検討しましょう。特に恋愛に関しては、衝動的な選択が後悔につながる可能性があるので、よく考えてください。"
     },
     "scorpio": {
       "date": "2026-12-31",
       "sign": "Scorpio",
-      "horoscope": "Scorpio, love and romance are especially well-starred today. You’re more attuned to your feelings, and your approach to matters of the heart feels steadier and more practical than usual. Ease your grip and allow events to unfold naturally—fate may lead you somewhere worthwhile. Try not to overthink things, either; unnecessary worry can stir up doubts you don’t need.",
-      "horoscope_ja": "蠍座のあなたにとって、今日は特に恋愛運に恵まれた日です。自分の感情に敏感になり、恋愛に対するアプローチもいつもより落ち着いていて、現実的なものになるでしょう。肩の力を抜いて、物事が自然に展開するに任せましょう。運命はあなたを価値ある場所へと導いてくれるかもしれません。また、考えすぎないようにしましょう。不必要な心配は、不要な疑念を掻き立てるだけです。"
+      "horoscope": "Scorpio, romance is especially well-starred today. You’re more attuned to your feelings, and your approach to love feels steadier and more grounded than usual. Ease your grip and let events unfold naturally—fate may have a pleasant direction in mind. Try not to overthink or worry; it can stir up doubts that have no place in your heart right now.",
+      "horoscope_ja": "蠍座のあなたにとって、今日は特に恋愛運に恵まれた日です。自分の感情に敏感になり、恋愛に対する姿勢もいつもより安定していて地に足がついているように感じられます。肩の力を抜いて、物事が自然に展開するに任せましょう。運命はきっとあなたを良い方向へと導いてくれるはずです。考えすぎたり、心配しすぎたりするのは避けましょう。今はそんなことを考えても、心に余計な不安が湧いてくるだけです。"
     },
     "sagittarius": {
       "date": "2026-12-31",
       "sign": "Sagittarius",
-      "horoscope": "Sagittarius, today’s mood may feel out of step with your usual rhythm, and something could seem subtly off. Though you’re often ready to take charge, you might find yourself short on motivation—even getting moving may feel like a challenge. Your spark could seem muted, especially in matters of romance and beauty. If your thoughts feel hazy, give yourself a little time; clarity is on its way.",
-      "horoscope_ja": "射手座のあなたへ。今日はいつものリズムとずれた気分になり、何かが微妙におかしいと感じるかもしれません。普段は率先して行動するあなたですが、今日はやる気が出ず、行動を起こすことさえ困難に感じるかもしれません。特に恋愛や美容に関しては、あなたの情熱が抑えられているように感じられるでしょう。思考がぼんやりしているように感じたら、少し時間を置いてみてください。きっと明晰さが訪れるはずです。"
+      "horoscope": "Sagittarius, today’s mood may feel out of step with your usual rhythm, and something could leave you uneasy. Though you’re often eager to take charge, you might find your motivation unusually low. Your inner spark may seem muted, especially around romance and all things beautiful. If your thoughts feel hazy, give yourself time—the clouds should soon lift.",
+      "horoscope_ja": "射手座のあなたへ。今日はいつものリズムとずれた気分になり、何か不安なことが頭をよぎるかもしれません。普段は率先して行動するあなたですが、今日はやる気がいつもより低いと感じるかもしれません。特に恋愛や美しいものに関しては、内なる輝きが抑えられているように感じるでしょう。もし思考がぼんやりしているように感じたら、少し時間を置いてみてください。きっとすぐに気持ちが晴れるはずです。"
     },
     "capricorn": {
       "date": "2026-12-31",
       "sign": "Capricorn",
-      "horoscope": "Capricorn, matters of the heart are looking promising. Your practical, thoughtful approach is helping you clarify what you truly want in a partner. At the same time, emotions may be building toward a striking turning point. A dreamy, hazy mood could blur your perspective, so enjoy the romance while staying grounded.",
-      "horoscope_ja": "山羊座の皆さん、恋愛運は上向いています。あなたの現実的で思慮深いアプローチは、パートナーに本当に何を求めているのかを明確にするのに役立っています。同時に、感情が大きな転換点へと向かっているかもしれません。夢見心地でぼんやりとした気分が、物事の見方を曇らせる可能性があるので、地に足をつけてロマンスを楽しみましょう。"
+      "horoscope": "Capricorn, love and romance are looking promising. Your practical, thoughtful approach is helping you clarify what you truly seek in a partner. Still, emotions may be building toward a powerful turning point, and a dreamy, uncertain mood could make it harder than usual to stay grounded. Keep your plans in view while allowing your feelings room to unfold.",
+      "horoscope_ja": "山羊座のあなたにとって、恋愛運は有望です。あなたの現実的で思慮深いアプローチは、パートナーに本当に求めるものを明確にするのに役立っています。とはいえ、感情は大きな転換点に向かって高まっている可能性があり、夢見がちで不安定な気分は、いつもより地に足をつけることを難しくするかもしれません。計画をしっかりと立てつつ、感情が自然に湧き上がる余地も残しておきましょう。"
     },
     "aquarius": {
       "date": "2026-12-31",
       "sign": "Aquarius",
-      "horoscope": "Aquarius, today may draw you toward daydreams and imaginative escapes. Practical plans could encounter resistance, as the atmosphere favors the subtle and otherworldly. Tune in to your sensitivity and make room for creative pursuits or artistic projects. In matters of the heart, though, try to stay grounded and approach things realistically.",
-      "horoscope_ja": "水瓶座のあなたにとって、今日は空想や想像の世界への逃避に惹かれるかもしれません。現実的な計画は抵抗に遭う可能性があり、今は繊細で非現実的な雰囲気が漂っています。感受性に耳を傾け、創造的な活動や芸術的なプロジェクトのための時間を作りましょう。ただし、恋愛に関しては、地に足をつけて現実的に物事に取り組むように心がけてください。"
+      "horoscope": "Aquarius, today may draw you into a dreamy, imaginative headspace. Practical plans could meet resistance, as the day’s atmosphere favors the subtle and hard to pin down. Let your sensitive side guide you, and make room for creative pursuits. In matters of the heart, though, a little realism and steady footing may serve you best.",
+      "horoscope_ja": "水瓶座のあなたにとって、今日は夢見心地で想像力豊かな気分に浸りたくなるかもしれません。現実的な計画は抵抗に遭う可能性があり、今日の雰囲気は繊細で捉えどころのないものを好む傾向にあります。感受性豊かな自分に導かれるままに、創造的な活動に時間を割いてみましょう。ただし、恋愛に関しては、少し現実的な視点と着実な歩みが最善策となるでしょう。"
     },
     "pisces": {
       "date": "2026-12-31",
       "sign": "Pisces",
-      "horoscope": "Pisces, today invites you to tune in more deeply to your inner self, with your intuition especially sharp. Trust what you sense: looking inward may reveal answers to questions in the outside world. Let your emotions and imagination flow while staying anchored in love, beauty, and practical stability. If your thoughts feel hazy, reconnect with what keeps you grounded.",
-      "horoscope_ja": "魚座のあなたにとって、今日は特に直感が研ぎ澄まされ、より深く内なる自己と向き合う日です。感じたことを信じてください。内面を見つめることで、外の世界の疑問への答えが見つかるかもしれません。愛、美、そして現実的な安定感を大切にしながら、感情と想像力を自由に羽ばたかせましょう。もし思考がぼんやりとしているなら、自分を地に足の着いた状態に保ってくれるものと再び繋がってください。"
+      "horoscope": "Pisces, today invites you to tune in more deeply to your inner self—and your intuition may feel especially vivid. Trust those subtle instincts: answers to outside concerns can emerge when you turn inward. Let your imagination and tender emotions blend with a steady appreciation for love and beauty. If your thoughts begin to drift, ground yourself in what feels solid and dependable.",
+      "horoscope_ja": "魚座のあなたにとって、今日は内なる自己に深く耳を傾ける日です。直感が特に研ぎ澄まされるかもしれません。その繊細な感覚を信じてください。内面に目を向けることで、外的な悩みの答えが見つかるでしょう。想像力と繊細な感情を、愛と美への揺るぎない感謝の気持ちと融合させてください。もし思考がさまよい始めたら、しっかりとした、頼りになるものに意識を集中させましょう。"
     }
   }
 }
