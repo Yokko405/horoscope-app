@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-31T22:56:00.539Z",
-  "jst_date": "2027-01-01",
+  "updated_at": "2027-01-01T22:00:42.277Z",
+  "jst_date": "2027-01-02",
   "timezone": "Asia/Tokyo",
   "horoscopes": {
     "aries": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Aries",
-      "horoscope": "Aries, today’s lively conversations can fan the flames of your enthusiasm. Fresh inspiration, vivid dreams, and bold wishes may rise to the surface—give them room to take shape with your curious, adventurous spirit. Let that spark keep your inner fire blazing, then team up with others to turn your visions into something real.",
-      "horoscope_ja": "牡羊座のあなたへ。今日の活発な会話は、あなたの情熱に火をつけるでしょう。新たなインスピレーション、鮮やかな夢、そして大胆な願いが湧き上がってくるかもしれません。好奇心旺盛で冒険心あふれるあなたの精神で、それらが形になる余地を与えましょう。その火花を胸に、内なる情熱を燃やし続け、仲間と協力して、あなたのビジョンを現実のものにしてください。"
+      "horoscope": "Aries, remember that joy and fun are part of your path. Today may bring a serious, grounding mood that tries to dampen your spirits or pull you away from what’s been making you happy. Acknowledge the value of structure and stability, but don’t let them eclipse your sense of play.",
+      "horoscope_ja": "牡羊座の皆さん、喜びと楽しみはあなたの人生の道のりの一部であることを忘れないでください。今日は、あなたの気分を落ち込ませたり、これまであなたを幸せにしてきたものから引き離そうとするような、真面目で地に足の着いた気分が訪れるかもしれません。秩序と安定の価値を認めつつも、それらがあなたの遊び心を覆い隠してしまわないように気をつけましょう。"
     },
     "taurus": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Taurus",
-      "horoscope": "Taurus, you might feel tempted to slow everything down so you can map out plans, tidy up, and get things in order—but today calls for a lighter touch. Keep your spirits up and let events unfold; what you need will come together in its own time. Lean on the people around you, and remember that some of life’s most memorable moments happen without a plan. Give that to-do list a rest.",
-      "horoscope_ja": "牡牛座のみなさん、計画を立てたり、片付けたり、物事を整理したりするために、すべてをゆっくり進めたくなるかもしれませんが、今日はもう少し気楽に過ごしましょう。気分を明るく保ち、物事が自然に展開するに任せましょう。必要なものは、いずれ自然と揃います。周りの人に頼り、人生で最も記憶に残る瞬間は、計画なしに訪れるものだということを覚えておきましょう。やるべきことリストは一旦置いておきましょう。"
+      "horoscope": "Taurus, today’s grounded energy may remind you how much you value stability and a well-ordered life. Still, too much focus on the practical side can quietly dim your enjoyment. Notice whether everyday demands are crowding out the things that make you feel alive, and protect time for what sparks your passion and gives you purpose. Those joys are essential to your well-being.",
+      "horoscope_ja": "牡牛座のあなたにとって、今日の落ち着いたエネルギーは、安定と秩序ある生活をどれほど大切にしているかを思い出させてくれるかもしれません。しかし、実務的な面にばかり気を取られていると、いつの間にか楽しみが薄れてしまう可能性があります。日々の雑事に追われて、生き生きとした気持ちになれる時間が減っていないか意識し、情熱を燃やし、生きがいを感じられることに時間を割きましょう。そうした喜びは、あなたの幸福にとって欠かせないものです。"
     },
     "gemini": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Gemini",
-      "horoscope": "Gemini, seek out lively conversations and share the visions that inspire you. Your convictions aren’t yours alone, so let your voice be heard. Encourage harmony by bringing hidden truths into the open. Give yourself room to imagine a brighter world, easing the grip of everyday fears. Let love, collaboration, and abundance guide your choices—not insecurity, anxiety, or anger.",
-      "horoscope_ja": "双子座の皆さん、活発な会話を求め、あなたを刺激するビジョンを共有しましょう。あなたの信念はあなただけのものではありません。声を上げてください。隠された真実を明らかにすることで、調和を促しましょう。より明るい世界を想像する余裕を持ち、日々の不安を和らげてください。不安や怒りではなく、愛、協力、そして豊かさを指針として選択してください。"
+      "horoscope": "Gemini, choose your words thoughtfully today, as tensions could rise when competing pressures pull you in different directions. You may be thinking about what benefits everyone, while others appear focused on their own needs. At the same time, old fixes and familiar structures may be offered—even if they no longer fit your path. Trust your instincts and make your own way forward.",
+      "horoscope_ja": "双子座のあなたへ。今日は言葉遣いに十分注意してください。相反するプレッシャーがあなたを異なる方向へ引っ張るため、緊張が高まる可能性があります。あなたは皆にとって何が最善かを考えているかもしれませんが、周りの人は自分のニーズにばかり目を向けているかもしれません。同時に、たとえそれがもはやあなたの進むべき道に合わなくても、古い解決策や慣れ親しんだ仕組みが提示されるかもしれません。自分の直感を信じ、独自の道を切り開きましょう。"
     },
     "cancer": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Cancer",
-      "horoscope": "Cancer, it’s time to step outside and breathe deeply. Let the fresh air lift your spirits and restore your energy. Try yoga or a brisk jog to get your circulation flowing and your body feeling open. As you move, clear your mind and make room for new ideas and dreams to take shape within you.",
-      "horoscope_ja": "蟹座の皆さん、外に出て深呼吸をする時です。新鮮な空気で気分を高揚させ、エネルギーを回復させましょう。ヨガや軽快なジョギングで血行を促進し、体を解放してみてください。体を動かすことで心が落ち着き、新しいアイデアや夢が芽生える余地が生まれます。"
+      "horoscope": "Cancer, take time today to observe what’s unfolding around you and reflect before deciding how to move forward. Strong influences may be competing for your loyalty, but you don’t have to commit to just one approach. Stay open-minded: your best way ahead could blend insights from several different paths.",
+      "horoscope_ja": "蟹座の皆さん、今日は周囲で起こっていることをじっくり観察し、今後の行動を決める前に熟考する時間を取りましょう。強い影響力を持つ人々があなたの忠誠心を競い合っているかもしれませんが、一つの方法に固執する必要はありません。柔軟な姿勢を保ちましょう。最善の道は、複数の異なる道筋からの洞察を組み合わせることかもしれません。"
     },
     "leo": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Leo",
-      "horoscope": "Leo, give yourself permission to slow down today and drift into a pleasant, imaginative mood. Lovely things and enticing scents may especially draw you in, so consider a little shopping or a delicious meal. Keep your plans flexible and make room for conversation and connection. Enjoy the company of others, putting collaboration and partnership ahead of taking charge.",
-      "horoscope_ja": "獅子座のあなたへ。今日は少しペースを落として、心地よく想像力豊かな気分に浸ってみませんか。素敵なものや魅力的な香りに特に惹かれるかもしれません。ちょっとしたショッピングや美味しい食事を楽しむのも良いでしょう。予定は柔軟に立てて、会話や人との繋がりを大切にしてください。人との交流を楽しみ、主導権を握るよりも、協力やパートナーシップを優先しましょう。"
+      "horoscope": "Leo, expect a sudden shift as someone close to you may slow things down in your relationship. Tension could arise over a desire for greater structure and security. Right now, letting fun outweigh practical responsibilities risks gradually undermining something valuable between you. Address the imbalance early, before it grows.",
+      "horoscope_ja": "獅子座のあなたへ。身近な人が関係の進展を遅らせる可能性があり、急な変化が起こるかもしれません。より安定した関係や安心感を求める気持ちから、緊張が生じる可能性があります。今は、楽しみを優先して現実的な責任を怠ると、二人の間の大切な関係が徐々に損なわれる恐れがあります。不均衡が大きくなる前に、早めに対処しましょう。"
     },
     "virgo": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Virgo",
-      "horoscope": "Virgo, today’s magic may be difficult to pin down, so resist the urge to claim or control what catches your eye. Let yourself appreciate beauty without possessing it—like leaving a flower in bloom for others to enjoy. The day carries a light, uplifting energy; take it in and let your spirits rise.",
-      "horoscope_ja": "乙女座のあなたにとって、今日の魔法は捉えどころがないかもしれません。ですから、目に留まったものを自分のものにしたり、コントロールしようとする衝動を抑えましょう。美しさを所有するのではなく、ただただ鑑賞するのです。まるで、他の人が楽しめるように、花を咲かせたままにしておくように。今日は軽やかで高揚感のあるエネルギーに満ちています。そのエネルギーを全身で感じ、気分を高揚させましょう。"
+      "horoscope": "Virgo, just as your plans seem to be running like clockwork, romance may sweep in and throw your focus off course. Someone special could capture your attention, pulling you away from work. Whether that feels like a welcome distraction or a complication is up to you—but both love and your responsibilities matter. Aim for a thoughtful balance between the two.",
+      "horoscope_ja": "乙女座のあなたへ。計画が順調に進んでいるように見えても、ロマンスが突然訪れ、あなたの集中力を乱すかもしれません。特別な誰かがあなたの心を捉え、仕事からあなたを引き離す可能性があります。それが歓迎すべき気晴らしになるか、それとも厄介な問題になるかはあなた次第ですが、愛も仕事上の責任もどちらも大切です。この二つのバランスをうまく取るように心がけましょう。"
     },
     "libra": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Libra",
-      "horoscope": "Libra, today has a wonderfully smooth flow: pieces fall into place with surprising ease. Keep communication open, and meaningful connections can form as ideas and information move freely between people. A flash of inspiration may even set you off on a rewarding journey—whether across distance, through history, or within your imagination.",
-      "horoscope_ja": "天秤座のあなたにとって、今日は驚くほどスムーズな流れです。物事が驚くほど簡単にうまくいくでしょう。コミュニケーションを密に保つことで、人々の間でアイデアや情報が自由に交わされ、有意義な繋がりが生まれる可能性があります。ひらめきがきっかけとなり、距離を超えて、歴史を辿って、あるいは想像の世界で、実りある旅へと誘われるかもしれません。"
+      "horoscope": "Libra, your heart may be fluttering, drawing you toward a dreamy romantic escape where you’re the star. But something could keep your feet on the ground today—perhaps your conscience reminding you to handle your responsibilities before wandering into your personal fairytale.",
+      "horoscope_ja": "天秤座のあなた、心がときめき、自分が主役となる夢のようなロマンチックな旅へと誘われているかもしれません。しかし、今日は何かがあなたを地に足をつけてくれるでしょう。もしかしたら、個人的なおとぎ話に浸る前に、自分の責任を果たすようにと良心があなたに促しているのかもしれません。"
     },
     "scorpio": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Scorpio",
-      "horoscope": "Scorpio, your connection to dreams and imagination feels especially strong today, though you may need to shift your perspective to tune in. Choose a more hopeful outlook and look for the brighter side rather than assuming the worst. Share what’s on your mind, and consider how your words and actions can bring greater harmony to your inner circle.",
-      "horoscope_ja": "蠍座のあなたへ。今日は夢や想像力との繋がりが特に強く感じられるでしょう。ただし、その感覚を掴むには視点を変える必要があるかもしれません。最悪の事態を想定するのではなく、より希望に満ちた見方を選び、明るい面を探しましょう。心の中にあることを誰かに伝え、あなたの言葉や行動が、身近な人たちの間にどのような調和をもたらすことができるかを考えてみてください。"
+      "horoscope": "Scorpio, you may feel pulled in two directions as you work out the best route forward. One part of you wants to be bold, embrace the moment, and pursue what matters with confidence; another is mindful of obligations and limits. Rather than choosing one side, blend enthusiasm with responsibility and devise a plan that lets you move ahead on your own terms.",
+      "horoscope_ja": "蠍座のあなたは、これから進むべき最善の道を探る中で、二つの方向へ引っ張られるような感覚を覚えるかもしれません。大胆に、今この瞬間を謳歌し、自信を持って大切なことを追求したいという気持ちと、義務や限界を意識したいという気持ちが入り混じっています。どちらか一方を選ぶのではなく、情熱と責任感をうまく融合させ、自分らしいやり方で前進できるような計画を立てましょう。"
     },
     "sagittarius": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Sagittarius",
-      "horoscope": "Today’s warm, welcoming energy suits your lively Sagittarius spirit. Draw comfort and strength from those around you, and invest in building lasting bonds with friends. Your community is one of your greatest assets, so show others the respect and appreciation they deserve. Keep your own energy grounded by acknowledging the talents and strengths of the people around you.",
-      "horoscope_ja": "今日の温かく歓迎的なエネルギーは、活発な射手座のあなたにぴったりです。周りの人々から慰めと力を得て、友人との永続的な絆を築くことに力を注ぎましょう。コミュニティはあなたにとって最大の財産の一つです。周りの人々に敬意と感謝の気持ちを示しましょう。周囲の人々の才能と強みを認めることで、あなた自身のエネルギーも安定します。"
+      "horoscope": "Sagittarius, your romantic energy is especially vibrant today, and embracing it can bring you greater joy. Just be sure to stay grounded as you follow your heart. Let honesty and practical thinking form a steady foundation; without them, it may be difficult to create the boundaries and connections you want.",
+      "horoscope_ja": "射手座のあなた、今日は特にロマンチックなエネルギーが満ち溢れています。そのエネルギーを存分に発揮すれば、大きな喜びを得られるでしょう。ただし、心の声に従う時も、地に足をつけておくことを忘れないでください。正直さと現実的な思考を土台に据えましょう。それらがなければ、あなたが望む境界線や人間関係を築くのは難しいかもしれません。"
     },
     "capricorn": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Capricorn",
-      "horoscope": "Capricorn, respect boundaries today: wait for an invitation and accept only what’s freely offered. Good manners and consideration can strengthen friendships and help new connections flourish. A warm smile and upbeat spirit will make a lasting impression—and may soon open doors to invitations and opportunities you’ve been hoping for.",
-      "horoscope_ja": "山羊座の皆さん、今日は境界線を尊重しましょう。招待を待ち、自発的に提供されたものだけを受け入れるようにしてください。礼儀正しく思いやりのある態度は、友情を深め、新たな繋がりを育むのに役立ちます。温かい笑顔と明るい精神は、強い印象を残し、あなたが待ち望んでいた招待やチャンスへの扉を開くかもしれません。"
+      "horoscope": "Capricorn, stay on top of your responsibilities today, but don’t let the clock’s urgency crowd everything else out. Time may feel especially precious, as if the days are racing by, so make room for affection and romance in your schedule. If you feel hesitant at first, take that resistance as a nudge to explore this part of your life and grow more at ease with it.",
+      "horoscope_ja": "山羊座の皆さん、今日は自分の責任をしっかり果たしましょう。しかし、時間に追われるあまり、他のことを疎かにしないようにしてください。時間がいつも以上に貴重に感じられ、日々があっという間に過ぎ去っていくように思えるかもしれません。だからこそ、愛情やロマンスのための時間もスケジュールに組み込んでください。最初はためらいを感じるかもしれませんが、その抵抗感を、人生のこの側面を探求し、より心地よく過ごせるようになるためのきっかけと捉えましょう。"
     },
     "aquarius": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Aquarius",
-      "horoscope": "Aquarius, let your individuality take center stage—you’re poised to shine today. Though a touch of illusion or uncertainty may color events, it could lead you toward exactly what you need. The missing answer or opportunity may arrive from an unexpected source, so trust that it’s on its way. Stay curious and welcome fresh ideas and information, even when they seem unusual.",
-      "horoscope_ja": "水瓶座のあなた、今日はあなたの個性を存分に発揮しましょう。輝くチャンスが待っています。多少の不安や不確実性が物事を彩るかもしれませんが、それはまさにあなたが必要としているものへと導いてくれるでしょう。探し求めていた答えやチャンスは、思いがけないところからやってくるかもしれません。きっと訪れると信じてください。好奇心を持ち続け、たとえ一見奇妙に思えても、新しいアイデアや情報を積極的に受け入れましょう。"
+      "horoscope": "Aquarius, you may feel pulled between two directions today, though neither offers a particularly compelling reason to choose it. Be ready to adapt to the situation around you so you can meet your obligations and follow through on your responsibilities. Someone close may gently draw your attention away, so do your best to stay focused and avoid getting sidetracked.",
+      "horoscope_ja": "水瓶座のあなたは、今日は二つの方向の間で揺れ動くような感覚を覚えるかもしれません。しかし、どちらを選んでも決定的な理由は見当たりません。周囲の状況に適応する準備をして、義務を果たし、責任を全うできるようにしましょう。身近な人がそっとあなたの注意をそらそうとするかもしれませんが、集中力を保ち、脇道に逸れないように努めてください。"
     },
     "pisces": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sign": "Pisces",
-      "horoscope": "Pisces, making progress into unfamiliar territory may require letting go of a few things along the way. Plans won’t always unfold exactly as you imagined, and that’s simply part of life. Keep things uncomplicated and allow them to flow. Often, it’s the competing thoughts in your head that turn small concerns into bigger knots. Choose calm, quiet the mental noise, and make ease your guide.",
-      "horoscope_ja": "魚座の皆さん、未知の領域へ進むには、途中でいくつかのことを手放す必要があるかもしれません。計画通りに物事が進むとは限りません。それは人生の一部です。物事を複雑にせず、流れに身を任せましょう。小さな悩みが大きな問題に発展するのは、頭の中で様々な考えがせめぎ合うことが原因であることが多いのです。心を落ち着かせ、雑念を静め、安らぎを道しるべにしましょう。"
+      "horoscope": "Pisces, tensions could run high in your interactions today. You may feel pulled between a desire for steadiness and structure and other people’s urge to let loose and have fun. Getting caught between these opposing moods can be frustrating, especially since no one—including you—may be eager to bend. Keep some perspective and try not to treat every disagreement as a major issue.",
+      "horoscope_ja": "魚座のあなたへ。今日は人との交流で緊張が高まるかもしれません。あなたは安定と秩序を求める一方で、周りの人は羽目を外して楽しみたいという気持ちに引き裂かれるような感覚を覚えるでしょう。こうした相反する感情に挟まれるのは、特にあなたを含め誰も譲歩したがらない場合、イライラするものです。冷静さを保ち、あらゆる意見の相違を重大な問題として捉えないようにしましょう。"
     }
   }
 }
